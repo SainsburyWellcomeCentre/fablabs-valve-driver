@@ -1,0 +1,55 @@
+name: Release
+
+# Runs only when a version tag such as v1.2.0 is pushed.
+# A tag with a hyphen, such as v1.2.0-rc1, is published as a pre-release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  KICAD_IMAGE: kicad/kicad:10.0.8
+  SOLIDCRAFT_VERSION: 0.66.0
+  SOLIDCRAFT_SHA256: 2f3ac755a7eed592d3b4d67c6f417bace59f58909ddd9e4a35fd1cca09f83490
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install the KiCad and SolidCraft command lines
+        run: |
+          bin="$RUNNER_TEMP/bin"
+          mkdir -p "$bin"
+          echo "$bin" >> "$GITHUB_PATH"
+
+          docker pull --quiet "$KICAD_IMAGE"
+          cat > "$bin/kicad-cli" <<'SH'
+          #!/bin/sh
+          exec docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp \
+            --volume "$GITHUB_WORKSPACE:$GITHUB_WORKSPACE" --volume "$RUNNER_TEMP:$RUNNER_TEMP" \
+            --workdir "$PWD" "$KICAD_IMAGE" kicad-cli "$@"
+          SH
+          chmod +x "$bin/kicad-cli"
+
+          name="solidcraft-cli-$SOLIDCRAFT_VERSION-linux-x86_64"
+          curl -fsSL -o "$RUNNER_TEMP/solidcraft.tar.gz" \
+            "https://github.com/tangency-labs/solidcraft/releases/download/v$SOLIDCRAFT_VERSION/$name.tar.gz"
+          echo "$SOLIDCRAFT_SHA256  $RUNNER_TEMP/solidcraft.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/solidcraft.tar.gz" -C "$bin" --strip-components=1 "$name/solidcraft-cli"
+
+      - name: Build the release files
+        run: bash .github/scripts/build-release.sh "$GITHUB_REF_NAME" "$RUNNER_TEMP/release"
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRERELEASE: ${{ contains(github.ref_name, '-') }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" \
+            --prerelease="$PRERELEASE" --notes-file .github/release-notes.md \
+            "$RUNNER_TEMP"/release/*

@@ -8,16 +8,19 @@ This board accepts a 3.3–5V TTL logic input and drives solenoid valves from a 
 
 <table>
   <tr>
-    <td><img src=".img/assembled_M5.png" alt="M5 Connector" width="300"/></td>
-    <td><img src=".img/assembled_pin.png" alt="Pin Header" width="300"/></td>
+    <td><img src="doc/.img/assembled_M5.png" alt="M5 Connector" width="300"/></td>
+    <td><img src="doc/.img/assembled_pin.png" alt="Pin Header" width="300"/></td>
   </tr>
 </table>
 
-<!-- ## 🌐 View Online
+## 🌐 View Online
 
-### eCAD
+[![Open the live viewer](https://img.shields.io/badge/Open_the_live_viewer-0b5cad?style=for-the-badge)](https://sainsburywellcomecentre.github.io/fablabs-valve-driver/)
 
-View the complete electronic design project online via [Altium 365 Viewer](https://sainsburywellcomecentre.github.io/fablabs-documentation/#fablabs-valve-driver) -->
+Explore the design in your browser, with nothing to install:
+
+- [Mechanical](https://sainsburywellcomecentre.github.io/fablabs-valve-driver/#mechanical): interactive 3D model of the assembly
+- [Electronics](https://sainsburywellcomecentre.github.io/fablabs-valve-driver/#electronics): schematic, PCB and BOM
 
 ## Electrical Specifications
 
@@ -32,9 +35,9 @@ View the complete electronic design project online via [Altium 365 Viewer](https
 
 <table>
   <tr>
-    <td><img src=".img/M5_connector.png" alt="M5 Connector Pinout" width="300"/></td>
-    <td><img src=".img/pin_header.png" alt="Pin Header Pinout" width="300"/></td>
-    <td><img src=".img/screw_terminal.png" alt="Screw Terminal Pinout" width="300"/></td>
+    <td><img src="doc/.img/M5_connector.png" alt="M5 Connector Pinout" width="300"/></td>
+    <td><img src="doc/.img/pin_header.png" alt="Pin Header Pinout" width="300"/></td>
+    <td><img src="doc/.img/screw_terminal.png" alt="Screw Terminal Pinout" width="300"/></td>
   </tr>
 </table>
 
@@ -44,36 +47,38 @@ Check out the **[latest release](https://github.com/SainsburyWellcomeCentre/fabl
 
 ## 💻 Software Requirements
 
-To access the source design files:
+To open and edit the source design files:
 
-- **Altium Designer 24** or newer  
-  Academic licenses available via [Altium Education](https://www.altium.com/education/)
+- **Electronics** ([hardware/eCAD](hardware/eCAD)): [KiCad 10](https://www.kicad.org/download/) or newer
+- **Mechanical** ([hardware/mCAD](hardware/mCAD)): [SolidCraft](https://solidcraft.io/)
 
-- **Autodesk Inventor Pro 2025** or newer  
-  Academic licenses via [Autodesk Education](https://www.autodesk.com/education/home)
+## 🚀 Making a release
+
+1. Update the version numbers in [.github/release-notes.md](.github/release-notes.md) and push to `main`.
+2. Tag that commit and push the tag:
+
+   ```sh
+   git tag v1.2.0
+   git push origin v1.2.0
+   ```
+
+GitHub Actions then exports the production files from the KiCad and SolidCraft sources and publishes the release. Use a tag with a hyphen, such as `v1.2.0-rc1`, for a trial run: it is published as a pre-release and does not replace the latest release.
 
 ## 📜 License
 
-**Sainsbury Wellcome Centre hardware is released under** [Creative Commons Attribution-ShareAlike 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/).
+| Files                                                  | License                            |
+| ------------------------------------------------------ | ---------------------------------- |
+| [hardware](hardware): electronic and mechanical design | [CERN-OHL-W-2.0](hardware/LICENSE) |
+| Everything else                                        | [BSD 3-Clause](LICENSE)            |
 
-You are free to:
+You may use, study, modify, make and sell the hardware. If you share the design, a modified version or products made from it, the CERN license requires you to:
 
-- **Share** — copy and redistribute the material in any medium or format
-- **Adapt** — remix, transform, and build upon the material for any purpose
+- **Keep the notices**: retain the copyright and license notices, and state what you changed.
+- **Share the source**: make the complete source of this design, including your changes, available under the same license.
 
-Under the following terms:
+A larger product that includes this design can use other terms for its own separate parts.
 
-- **Attribution** — Give appropriate credit, link to the license, and indicate changes.
-- **ShareAlike** — Distribute your contributions under the same license.
-- **No additional restrictions** — Don’t apply legal or technological measures that prevent others from doing anything the license permits.
-
-> For the full legal text, see [LICENSE](LICENSE).
-
-## ❤ Contributors
-
- <a href = "https://github.com/sainsburywellcomecentre/fablabs-valve-driver/graphs/contributors">
-   <img src = "https://contrib.rocks/image?repo=sainsburywellcomecentre/fablabs-valve-driver" alt="Contributors"/>
- </a>
+> This is only a summary. The linked license files contain the full legal text.
 
 ## 📧 Contact
 

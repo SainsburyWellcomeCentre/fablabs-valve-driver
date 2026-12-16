@@ -18944,7 +18944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b612a1a-e6c5-498b-805b-cb62beb926b5")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR013"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -19001,7 +19001,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -19478,7 +19478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2cda6708-f188-4f1b-9a00-f7f09155d273")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR014"
 			(at 193.04 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -19535,7 +19535,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -19552,7 +19552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f7dbdfb-8bc7-4ff8-9b8b-d8db6f85235c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR012"
 			(at 185.42 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -19609,7 +19609,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -19626,7 +19626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38551a1d-22c0-44f9-8134-e52b3cee33a2")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR08"
 			(at 137.16 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19683,7 +19683,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -19700,7 +19700,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42c94f1b-a194-43fe-938c-fef9c046c5a3")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01"
 			(at 91.44 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19757,7 +19757,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -20174,7 +20174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6634843f-791f-4536-9f1f-91e26e715eec")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR011"
 			(at 157.48 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -20231,7 +20231,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -20443,7 +20443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7363c74a-fb46-4106-89cc-6776321f5333")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR09"
 			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20500,7 +20500,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -20731,7 +20731,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "846c7976-d2b3-4877-964f-202de1c46e96")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR04"
 			(at 93.98 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20788,7 +20788,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -20997,7 +20997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91932e50-fd4f-405b-9ddc-da5cea2d9520")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR06"
 			(at 121.92 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -21054,7 +21054,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -21071,7 +21071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9363ec2b-2ddb-4ea7-966b-9cda97c30e57")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR010"
 			(at 149.86 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -21128,7 +21128,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -21772,7 +21772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c45dc35b-7ba3-481e-8721-2a1bb155647b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR02"
 			(at 91.44 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -21829,7 +21829,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -21846,7 +21846,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7055fdc-f9ea-4de0-9222-67e3af5e877a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR05"
 			(at 111.76 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -21903,7 +21903,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -21920,7 +21920,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea9c6929-8ffc-4a95-b2a7-06e340b759a4")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR07"
 			(at 137.16 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -21977,7 +21977,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -21994,7 +21994,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f45f6934-e772-488a-a1f6-a75c6e4bda5f")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR03"
 			(at 93.98 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -22051,7 +22051,7 @@
 		(instances
 			(project "valve driver"
 				(path "/0a7359d9-764b-4d32-b03f-bdaebb4aad7c"
-					(reference "#PWR?")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
