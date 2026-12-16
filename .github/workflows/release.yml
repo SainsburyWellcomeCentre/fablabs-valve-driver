@@ -1,7 +1,7 @@
 name: Release
 
-# Runs only when a version tag such as v1.2.0 is pushed.
-# A tag with a hyphen, such as v1.2.0-rc1, is published as a pre-release.
+# Runs only when a version tag such as v1.1.1 is pushed.
+# A tag with a hyphen, such as v1.1.1-rc1, is published as a pre-release.
 on:
   push:
     tags: ["v*"]
@@ -21,7 +21,15 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Install the KiCad and SolidCraft command lines
+      - name: Get the shared release notes template
+        uses: actions/checkout@v7
+        with:
+          repository: SainsburyWellcomeCentre/fablabs-documentation
+          path: .fablabs-documentation
+          sparse-checkout: templates
+          persist-credentials: false
+
+      - name: Install KiCad and SolidCraft
         run: |
           bin="$RUNNER_TEMP/bin"
           mkdir -p "$bin"
@@ -43,13 +51,18 @@ jobs:
           tar -xzf "$RUNNER_TEMP/solidcraft.tar.gz" -C "$bin" --strip-components=1 "$name/solidcraft-cli"
 
       - name: Build the release files
-        run: bash .github/scripts/build-release.sh "$GITHUB_REF_NAME" "$RUNNER_TEMP/release"
+        run: bash .github/scripts/build-release.sh "$RUNNER_TEMP/release" .fablabs-documentation/templates/release
 
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
           PRERELEASE: ${{ contains(github.ref_name, '-') }}
         run: |
+          # GitHub replaces spaces in file names with dots, so show the real name as a label.
+          assets=()
+          for file in "$RUNNER_TEMP"/release/files/*; do
+            assets+=("$file#$(basename "$file")")
+          done
           gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" \
-            --prerelease="$PRERELEASE" --notes-file .github/release-notes.md \
-            "$RUNNER_TEMP"/release/*
+            --prerelease="$PRERELEASE" --notes-file "$RUNNER_TEMP/release/notes.md" \
+            "${assets[@]}"

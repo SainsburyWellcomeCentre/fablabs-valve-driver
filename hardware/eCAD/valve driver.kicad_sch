@@ -2314,262 +2314,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "${ADD3}"
-		(exclude_from_sim no)
-		(at 200 194.55 0)
-		(effects
-			(font
-				(size 2.286 2.286)
-			)
-			(justify left bottom)
-		)
-		(uuid "2ce36457-d1d2-4adf-aeba-1b6b1272fdc8")
-	)
-	(text "/"
-		(exclude_from_sim no)
-		(at 154 198.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify bottom)
-		)
-		(uuid "44fdfc5b-ef63-4117-8497-e4b819fe353c")
-	)
-	(text "REVISION"
-		(exclude_from_sim no)
-		(at 139 193.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "4dac3ee2-3293-48f2-82b6-f0a89e28ca36")
-	)
-	(text "PROJECT"
-		(exclude_from_sim no)
-		(at 43 203.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "590cbf0e-72e6-4dfa-bbc4-80eb53c5a7de")
-	)
-	(text "${SHEETSIZE}"
-		(exclude_from_sim no)
-		(at 149 203.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a078910-6a5f-4156-94c6-eb566e15077b")
-	)
-	(text "${SWCGROUP}"
-		(exclude_from_sim no)
-		(at 163 184.55 0)
-		(effects
-			(font
-				(size 2.286 2.286)
-			)
-			(justify left bottom)
-		)
-		(uuid "5ad84314-5b8c-4aae-9046-6979838eeeb8")
-	)
-	(text "FILE"
-		(exclude_from_sim no)
-		(at 43 193.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "69c2a53d-a273-44b4-86be-83903beb14cd")
-	)
-	(text "${##}"
-		(exclude_from_sim no)
-		(at 155 198.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "7feb23c2-c5c0-467a-b7eb-511069211842")
-	)
-	(text "${SHEETNAME}"
-		(exclude_from_sim no)
-		(at 43 188.55 0)
-		(effects
-			(font
-				(size 3.175 3.175)
-			)
-			(justify left bottom)
-		)
-		(uuid "8c5fa8ac-d485-44df-9059-fa7f0bd9b9b1")
-	)
-	(text "${ADD1}"
-		(exclude_from_sim no)
-		(at 163 194.55 0)
-		(effects
-			(font
-				(size 2.286 2.286)
-			)
-			(justify left bottom)
-		)
-		(uuid "919e35af-6c4b-4382-b358-1ea49d43cf41")
-	)
-	(text "${REVISION}"
-		(exclude_from_sim no)
-		(at 154 193.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d232381-f208-4047-97d8-8bd47c556090")
-	)
-	(text "DATE"
-		(exclude_from_sim no)
-		(at 109 198.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "a21f8a43-4deb-45c6-b6f5-05c59862c869")
-	)
-	(text "SIZE"
-		(exclude_from_sim no)
-		(at 139 203.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "ad7e9f00-b0e4-44ef-b564-05ec80b39a31")
-	)
-	(text "${FILENAME}"
-		(exclude_from_sim no)
-		(at 51 193.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "aeb52225-5e44-4f44-bdf6-ec4f23959f59")
-	)
-	(text "SHEET"
-		(exclude_from_sim no)
-		(at 139 198.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "b34f05dd-2c45-43a8-9cf4-924d94474cfe")
-	)
-	(text "${ADD2}"
-		(exclude_from_sim no)
-		(at 163 199.55 0)
-		(effects
-			(font
-				(size 2.286 2.286)
-			)
-			(justify left bottom)
-		)
-		(uuid "ba236140-4fab-4cef-8018-113e26b1de5b")
-	)
-	(text "${PROJECT}"
-		(exclude_from_sim no)
-		(at 58 203.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "bcb101fe-c376-461d-947f-eb5d538e71a4")
-	)
-	(text "${ORG}"
-		(exclude_from_sim no)
-		(at 163 189.55 0)
-		(effects
-			(font
-				(size 2.286 2.286)
-			)
-			(justify left bottom)
-		)
-		(uuid "c89e3d84-bdeb-4248-9d22-ac0fda0429bb")
-	)
-	(text "${#}"
-		(exclude_from_sim no)
-		(at 153 198.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify right bottom)
-		)
-		(uuid "cd8ad6a6-7c0e-46fd-a123-f43dfaf7b3b8")
-	)
-	(text "${CURRENT_DATE}"
-		(exclude_from_sim no)
-		(at 118 198.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "d79fb3f1-81f5-483f-b73b-2deead9657fb")
-	)
-	(text "${WEBADDRESS}"
-		(exclude_from_sim no)
-		(at 163 204.55 0)
-		(effects
-			(font
-				(size 2.286 2.286)
-			)
-			(justify left bottom)
-		)
-		(uuid "de8b0786-3f4e-4623-b6b4-f3a6bd203747")
-	)
-	(text "VARIANT"
-		(exclude_from_sim no)
-		(at 43 198.55 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4799e8a-2ad3-468d-88f8-8afa213dd343")
-	)
-	(text "${VARIANTNAME}"
-		(exclude_from_sim no)
-		(at 57 198.55 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "e905db8f-8f90-4476-b884-5e89b7e5aed1")
-	)
 	(text_box "Pin Definition:\n\n1 : GND\n2 : NC\n3 : INPUT\n4 : VCC"
 		(exclude_from_sim no)
-		(at 99.06 123.19 0)
+		(at 86.36 139.7 0)
 		(size -17.78 17.78)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2591,7 +2338,7 @@
 	)
 	(text_box "ILIM: Vref/10/Rs = 1.5A"
 		(exclude_from_sim no)
-		(at 198.12 125.73 0)
+		(at 185.42 142.24 0)
 		(size -30.48 5.08)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2612,71 +2359,60 @@
 		(uuid "a8e34584-eb92-4f56-a25a-d08bd6dd672a")
 	)
 	(junction
-		(at 93.98 36.83)
+		(at 81.28 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "583a52d5-41bf-4b9b-be50-1881d40d407f")
 	)
 	(junction
-		(at 149.86 74.93)
+		(at 137.16 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58941770-f962-44c9-9ff6-cdb2b0d17204")
 	)
 	(junction
-		(at 93.98 44.45)
+		(at 81.28 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8159b3fb-d146-4d3c-b3d2-39d9bfc10b62")
 	)
 	(junction
-		(at 137.16 36.83)
+		(at 124.46 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4aa2335-6684-43c0-aeab-59e57a2141a5")
 	)
 	(junction
-		(at 185.42 113.03)
+		(at 172.72 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7d68b0a-dfea-4231-bb27-af1dd8d4e7dd")
 	)
 	(junction
-		(at 193.04 74.93)
+		(at 180.34 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2463dc6-e8ef-47ff-8f48-8a57f7bb28ec")
 	)
 	(no_connect
-		(at 132.08 41.91)
+		(at 119.38 58.42)
 		(uuid "79da4016-fa6e-47d1-ad2e-f8f3cdf66422")
 	)
 	(no_connect
-		(at 157.48 105.41)
+		(at 144.78 121.92)
 		(uuid "8cb8a47e-7c92-4369-b50b-8a4b7bc9a0e2")
 	)
 	(no_connect
-		(at 106.68 105.41)
+		(at 93.98 121.92)
 		(uuid "c825a1d6-9a80-48ba-aeb4-8a1d5f27704c")
 	)
 	(no_connect
-		(at 106.68 39.37)
+		(at 93.98 55.88)
 		(uuid "fc23e1df-c4ee-46e0-be9d-daa57774e54c")
-	)
-	(polyline
-		(pts
-			(xy 108 194.55) (xy 108 199.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "0ed44fed-141a-4946-8f78-a9406e36581e")
 	)
 	(wire
 		(pts
-			(xy 132.08 36.83) (xy 137.16 36.83)
+			(xy 119.38 53.34) (xy 124.46 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2684,20 +2420,9 @@
 		)
 		(uuid "17d23625-8208-4262-900f-eb6611264674")
 	)
-	(polyline
-		(pts
-			(xy 232 179.55) (xy 40 179.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "187a0385-01a9-4210-9537-1609e513bc1d")
-	)
 	(wire
 		(pts
-			(xy 185.42 110.49) (xy 185.42 113.03)
+			(xy 172.72 127) (xy 172.72 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2707,7 +2432,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 74.93) (xy 185.42 97.79)
+			(xy 172.72 91.44) (xy 172.72 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2717,7 +2442,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 102.87) (xy 106.68 102.87)
+			(xy 111.76 119.38) (xy 93.98 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2727,7 +2452,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 74.93) (xy 157.48 97.79)
+			(xy 144.78 91.44) (xy 144.78 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2737,7 +2462,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 44.45) (xy 106.68 44.45)
+			(xy 81.28 60.96) (xy 93.98 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2745,31 +2470,9 @@
 		)
 		(uuid "50c0ef15-2ef7-463d-b828-f8f94bab8fe4")
 	)
-	(polyline
-		(pts
-			(xy 162 194.55) (xy 40 194.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "660d140c-e5d4-4e20-a18e-1ec8edef0cae")
-	)
-	(polyline
-		(pts
-			(xy 232 179.55) (xy 232 204.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "7a38b87f-63db-49c2-b6c6-4a325aaf2d5e")
-	)
 	(wire
 		(pts
-			(xy 121.92 69.85) (xy 104.14 69.85)
+			(xy 109.22 86.36) (xy 91.44 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2779,7 +2482,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 67.31) (xy 116.84 67.31)
+			(xy 91.44 83.82) (xy 104.14 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2787,20 +2490,9 @@
 		)
 		(uuid "7b6df642-d916-4896-b0f6-68bc2c0ce975")
 	)
-	(polyline
-		(pts
-			(xy 40 199.55) (xy 162 199.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "7bdd9b18-5095-4076-aa0c-3abab82fc0d1")
-	)
 	(wire
 		(pts
-			(xy 104.14 72.39) (xy 104.14 77.47)
+			(xy 91.44 88.9) (xy 91.44 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2810,7 +2502,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 36.83) (xy 106.68 36.83)
+			(xy 81.28 53.34) (xy 93.98 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2820,7 +2512,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 77.47) (xy 111.76 77.47)
+			(xy 91.44 93.98) (xy 99.06 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2828,20 +2520,9 @@
 		)
 		(uuid "87718c8b-a968-4953-9a26-731604199c2e")
 	)
-	(polyline
-		(pts
-			(xy 40 179.55) (xy 40 204.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "8cc6c9f5-74cc-45ea-8a45-c4e469c540ec")
-	)
 	(wire
 		(pts
-			(xy 157.48 113.03) (xy 157.48 110.49)
+			(xy 144.78 129.54) (xy 144.78 127)
 		)
 		(stroke
 			(width 0)
@@ -2849,42 +2530,9 @@
 		)
 		(uuid "97d8b9af-2426-48d5-b0b2-baa629092ce5")
 	)
-	(polyline
-		(pts
-			(xy 292 179.55) (xy 232 179.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "9ff042f3-14e1-45f4-8b2b-60bcbf2e3356")
-	)
-	(polyline
-		(pts
-			(xy 162 179.55) (xy 162 204.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "ace9cab7-ae34-47e4-9088-980e7889d055")
-	)
-	(polyline
-		(pts
-			(xy 138 189.55) (xy 138 204.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "b1c815cd-afef-44cf-be8e-ace213782b7a")
-	)
 	(wire
 		(pts
-			(xy 106.68 44.45) (xy 106.68 41.91)
+			(xy 93.98 60.96) (xy 93.98 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2894,7 +2542,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 102.87) (xy 157.48 102.87)
+			(xy 119.38 119.38) (xy 144.78 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2904,7 +2552,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 74.93) (xy 157.48 74.93)
+			(xy 137.16 91.44) (xy 144.78 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2914,7 +2562,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 74.93) (xy 185.42 74.93)
+			(xy 180.34 91.44) (xy 172.72 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2922,20 +2570,9 @@
 		)
 		(uuid "f35bc466-0101-4a24-b64a-a0c6c3465e6a")
 	)
-	(polyline
-		(pts
-			(xy 40 189.55) (xy 162 189.55)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "f53dcce1-93fa-4666-a9f5-b29fbc0afa48")
-	)
 	(wire
 		(pts
-			(xy 185.42 102.87) (xy 203.2 102.87)
+			(xy 172.72 119.38) (xy 190.5 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2945,7 +2582,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 105.41) (xy 203.2 105.41)
+			(xy 172.72 121.92) (xy 190.5 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2954,7 +2591,7 @@
 		(uuid "fb36b08e-8e6c-4fdc-a236-2c4557d933a8")
 	)
 	(image
-		(at 262.061 192.9445)
+		(at 251.901 173.8945)
 		(scale 0.42623)
 		(uuid "3c28fc18-cbb3-4039-a3dc-c09eea31c8e0")
 		(data "Qk02aA0AAAAAADYAAAAoAAAAAAQAAB4BAAABABgAAAAAAAAAAACHHQAAhx0AAAAAAAAAAAAA////"
@@ -18704,7 +18341,7 @@
 		)
 	)
 	(label "OUTB"
-		(at 187.96 105.41 0)
+		(at 175.26 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18714,7 +18351,7 @@
 		(uuid "40fe55cb-7613-47c3-9a5f-78d94a0ca173")
 	)
 	(label "INPUT"
-		(at 114.3 102.87 0)
+		(at 101.6 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18724,7 +18361,7 @@
 		(uuid "5c4f4573-19f0-4207-8087-323945ae36ef")
 	)
 	(label "INPUT"
-		(at 106.68 67.31 0)
+		(at 93.98 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18734,7 +18371,7 @@
 		(uuid "63bbe87e-e6d8-4d50-8aad-dc835a38eb23")
 	)
 	(label "OUTA"
-		(at 187.96 102.87 0)
+		(at 175.26 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18745,7 +18382,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:Terminal Block 2")
-		(at 213.36 100.33 0)
+		(at 200.66 116.84 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -18756,7 +18393,7 @@
 		(dnp no)
 		(uuid "01533f3a-8c2e-4e49-8e53-e7089502ceb1")
 		(property "Reference" "CN3"
-			(at 208.28 97.79 0)
+			(at 195.58 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18767,7 +18404,7 @@
 			)
 		)
 		(property "Value" "VALVE/MOTOR"
-			(at 208.28 100.33 0)
+			(at 195.58 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18778,7 +18415,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:TH-5.00-1X2P"
-			(at 213.36 100.33 0)
+			(at 200.66 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18789,7 +18426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 100.33 0)
+			(at 200.66 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18800,7 +18437,7 @@
 			)
 		)
 		(property "Description" "1x2P 20A -40℃~+105℃ 250V Green 12~22 Direct Insert 5mm 2.5 1 2 Plugin,P=5mm Screw Terminal Blocks"
-			(at 213.36 100.33 0)
+			(at 200.66 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18811,7 +18448,7 @@
 			)
 		)
 		(property "PARTNUMBER" "WJ128V-5.0-2P"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18823,7 +18460,7 @@
 			)
 		)
 		(property "GENDER" "Male"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18835,7 +18472,7 @@
 			)
 		)
 		(property "NUMBER OF ROWS" "1"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18847,7 +18484,7 @@
 			)
 		)
 		(property "LCSC PART N." "C8269"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18859,7 +18496,7 @@
 			)
 		)
 		(property "PITCH" "5mm"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18871,7 +18508,7 @@
 			)
 		)
 		(property "MOUNT" "Thought Hole"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18883,7 +18520,7 @@
 			)
 		)
 		(property "NUMBER OF POSITIONS" "2"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18895,7 +18532,7 @@
 			)
 		)
 		(property "NUMBER OF CONTACTS" "2"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18907,7 +18544,7 @@
 			)
 		)
 		(property "ORIENTATION" "Straight"
-			(at 202.692 100.33 0)
+			(at 189.992 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18935,7 +18572,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:VCC_BAR")
-		(at 193.04 74.93 180)
+		(at 180.34 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18945,7 +18582,7 @@
 		(dnp no)
 		(uuid "1b612a1a-e6c5-498b-805b-cb62beb926b5")
 		(property "Reference" "#PWR013"
-			(at 193.04 74.93 0)
+			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18956,7 +18593,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 193.04 71.12 0)
+			(at 180.34 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18966,7 +18603,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 74.93 0)
+			(at 180.34 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18976,7 +18613,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 74.93 0)
+			(at 180.34 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18986,7 +18623,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 74.93 0)
+			(at 180.34 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19010,7 +18647,7 @@
 	(symbol
 		(lib_name "Cap_1")
 		(lib_id "Sainsbury Wellcome Centre:Cap")
-		(at 149.86 78.74 90)
+		(at 137.16 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19020,7 +18657,7 @@
 		(dnp no)
 		(uuid "20820d96-7f9e-4570-957c-3916c79c3135")
 		(property "Reference" "C3"
-			(at 150.114 78.232 90)
+			(at 137.668 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19031,7 +18668,7 @@
 			)
 		)
 		(property "Value" "C0603-100nF-50V"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19043,7 +18680,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:CAP_CHIP_0603"
-			(at 149.86 78.74 0)
+			(at 137.16 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19054,7 +18691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 78.74 0)
+			(at 137.16 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19065,7 +18702,7 @@
 			)
 		)
 		(property "Description" "0603 Multilayer Ceramic Capacitors MLCC"
-			(at 149.86 78.74 0)
+			(at 137.16 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19076,7 +18713,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "100nF"
-			(at 150.114 81.788 90)
+			(at 137.922 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19087,7 +18724,7 @@
 			)
 		)
 		(property "TOLERANCE" "10%"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19099,7 +18736,7 @@
 			)
 		)
 		(property "CAPACITOR TYPE" "Ceramic"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19111,7 +18748,7 @@
 			)
 		)
 		(property "ROHS" "Yes"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19123,7 +18760,7 @@
 			)
 		)
 		(property "MOUNT" "SMD"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19135,7 +18772,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "C0603"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19147,7 +18784,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X7R"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19159,7 +18796,7 @@
 			)
 		)
 		(property "PARTNUMBER" "CC0603KRX7R9BB104"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19171,7 +18808,7 @@
 			)
 		)
 		(property "LCSC PART N." "C14663"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19183,7 +18820,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0603"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19195,7 +18832,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "50V"
-			(at 147.574 74.422 90)
+			(at 134.874 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19223,7 +18860,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:LDO-5P-NC")
-		(at 111.76 34.29 0)
+		(at 99.06 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19233,7 +18870,7 @@
 		(dnp no)
 		(uuid "2095281f-4b73-4eaa-87e0-f405683e2dcb")
 		(property "Reference" "U1"
-			(at 111.76 31.75 0)
+			(at 99.06 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19244,7 +18881,7 @@
 			)
 		)
 		(property "Value" "TPS70933"
-			(at 111.76 34.29 0)
+			(at 99.06 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19255,7 +18892,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:SOT23-5"
-			(at 111.76 34.29 0)
+			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19266,7 +18903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 34.29 0)
+			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19277,7 +18914,7 @@
 			)
 		)
 		(property "Description" "LDO Regulator Pos 3.3V 0.15A 5-Pin SOT-23 T/R"
-			(at 111.76 34.29 0)
+			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19288,7 +18925,7 @@
 			)
 		)
 		(property "QUIESCENT CURRENT" "1uA"
-			(at 106.172 30.48 0)
+			(at 93.472 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19300,7 +18937,7 @@
 			)
 		)
 		(property "OUTPUT TYPE" "Fixed"
-			(at 106.172 30.48 0)
+			(at 93.472 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19312,7 +18949,7 @@
 			)
 		)
 		(property "LOAD REGULATION" "0.6%"
-			(at 106.172 30.48 0)
+			(at 93.472 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19324,7 +18961,7 @@
 			)
 		)
 		(property "PSRR" "80dB"
-			(at 106.172 30.48 0)
+			(at 93.472 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19336,7 +18973,7 @@
 			)
 		)
 		(property "PARTNUMBER" "TPS70933DBVR"
-			(at 111.76 46.99 0)
+			(at 99.06 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19348,7 +18985,7 @@
 			)
 		)
 		(property "LINE REGULATION" "0.1%"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19360,7 +18997,7 @@
 			)
 		)
 		(property "MAX OUTPUT CURRENT" "150mA"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19372,7 +19009,7 @@
 			)
 		)
 		(property "LCSC PART N." "C89347"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19384,7 +19021,7 @@
 			)
 		)
 		(property "ACCURACY" "2%"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19396,7 +19033,7 @@
 			)
 		)
 		(property "OUTPUT NOISE" "0.19mV"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19408,7 +19045,7 @@
 			)
 		)
 		(property "DROPOUT VOLTAGE" "960mV"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19420,7 +19057,7 @@
 			)
 		)
 		(property "MAX INPUT VOLTAGE" "30V"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19432,7 +19069,7 @@
 			)
 		)
 		(property "OUTPUT VOLTAGE" "3.3V"
-			(at 106.172 27.94 0)
+			(at 93.472 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19469,7 +19106,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 193.04 82.55 0)
+		(at 180.34 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19479,7 +19116,7 @@
 		(dnp no)
 		(uuid "2cda6708-f188-4f1b-9a00-f7f09155d273")
 		(property "Reference" "#PWR014"
-			(at 193.04 82.55 0)
+			(at 180.34 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19490,7 +19127,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 88.9 0)
+			(at 180.34 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19500,7 +19137,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 82.55 0)
+			(at 180.34 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19510,7 +19147,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 82.55 0)
+			(at 180.34 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19520,7 +19157,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 82.55 0)
+			(at 180.34 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19543,7 +19180,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 185.42 113.03 0)
+		(at 172.72 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19553,7 +19190,7 @@
 		(dnp no)
 		(uuid "2f7dbdfb-8bc7-4ff8-9b8b-d8db6f85235c")
 		(property "Reference" "#PWR012"
-			(at 185.42 113.03 0)
+			(at 172.72 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19564,7 +19201,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 185.42 119.38 0)
+			(at 172.72 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19574,7 +19211,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 113.03 0)
+			(at 172.72 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19584,7 +19221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 113.03 0)
+			(at 172.72 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19594,7 +19231,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 113.03 0)
+			(at 172.72 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19617,7 +19254,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 137.16 44.45 0)
+		(at 124.46 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19627,7 +19264,7 @@
 		(dnp no)
 		(uuid "38551a1d-22c0-44f9-8134-e52b3cee33a2")
 		(property "Reference" "#PWR08"
-			(at 137.16 44.45 0)
+			(at 124.46 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19638,7 +19275,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 50.8 0)
+			(at 124.46 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19648,7 +19285,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 44.45 0)
+			(at 124.46 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19658,7 +19295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 44.45 0)
+			(at 124.46 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19668,7 +19305,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 44.45 0)
+			(at 124.46 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19691,7 +19328,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:VCC_BAR")
-		(at 91.44 102.87 180)
+		(at 78.74 119.38 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19701,7 +19338,7 @@
 		(dnp no)
 		(uuid "42c94f1b-a194-43fe-938c-fef9c046c5a3")
 		(property "Reference" "#PWR01"
-			(at 91.44 102.87 0)
+			(at 78.74 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19712,7 +19349,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 91.44 99.06 0)
+			(at 78.74 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19722,7 +19359,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 102.87 0)
+			(at 78.74 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19732,7 +19369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 102.87 0)
+			(at 78.74 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19742,7 +19379,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 91.44 102.87 0)
+			(at 78.74 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19766,7 +19403,7 @@
 	(symbol
 		(lib_name "Res_1")
 		(lib_id "Sainsbury Wellcome Centre:Res")
-		(at 128.27 102.87 0)
+		(at 115.57 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19776,7 +19413,7 @@
 		(dnp no)
 		(uuid "46d53387-1aa2-4eb8-8f91-986e1f2fa068")
 		(property "Reference" "R1"
-			(at 127 102.87 0)
+			(at 114.3 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19787,7 +19424,7 @@
 			)
 		)
 		(property "Value" "R0603-1K"
-			(at 129.54 102.87 0)
+			(at 116.84 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19799,7 +19436,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:RES_CHIP_0603"
-			(at 128.27 102.87 0)
+			(at 115.57 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19810,7 +19447,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 102.87 0)
+			(at 115.57 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19821,7 +19458,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 0603 Chip Resistor"
-			(at 128.27 102.87 0)
+			(at 115.57 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19832,7 +19469,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "75V"
-			(at 123.232 100.33 0)
+			(at 110.532 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19844,7 +19481,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "R0603"
-			(at 123.232 100.33 0)
+			(at 110.532 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19856,7 +19493,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0603"
-			(at 123.232 100.33 0)
+			(at 110.532 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19868,7 +19505,7 @@
 			)
 		)
 		(property "PARTNUMBER" "0603WAF1001T5E"
-			(at 123.232 100.33 0)
+			(at 110.532 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19880,7 +19517,7 @@
 			)
 		)
 		(property "TOLERANCE" "1%"
-			(at 123.232 100.33 0)
+			(at 110.532 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19892,7 +19529,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 123.232 100.33 0)
+			(at 110.532 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19904,7 +19541,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "1k"
-			(at 129.54 102.87 0)
+			(at 116.84 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19915,7 +19552,7 @@
 			)
 		)
 		(property "NUMBER OF RESISTORS" "1"
-			(at 123.232 97.79 0)
+			(at 110.532 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19927,7 +19564,7 @@
 			)
 		)
 		(property "LCSC PART N." "C21190"
-			(at 123.232 97.79 0)
+			(at 110.532 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19939,7 +19576,7 @@
 			)
 		)
 		(property "POWER RATING" "100mW"
-			(at 123.232 97.79 0)
+			(at 110.532 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19967,7 +19604,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:TB67H450FNG")
-		(at 162.56 95.25 0)
+		(at 149.86 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19977,7 +19614,7 @@
 		(dnp no)
 		(uuid "53021b6d-e1b2-4551-9339-c7a7fa3f5a53")
 		(property "Reference" "U2"
-			(at 162.56 92.71 0)
+			(at 149.86 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19988,7 +19625,7 @@
 			)
 		)
 		(property "Value" "TB67H450FNG"
-			(at 162.56 95.25 0)
+			(at 149.86 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19999,7 +19636,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:SOIC8_EP_TI"
-			(at 162.56 95.25 0)
+			(at 149.86 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20010,7 +19647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 95.25 0)
+			(at 149.86 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20021,7 +19658,7 @@
 			)
 		)
 		(property "Description" "Brushed Motor Driver IC, 50V, 3.5A, SOP8 Package"
-			(at 162.56 95.25 0)
+			(at 149.86 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20032,7 +19669,7 @@
 			)
 		)
 		(property "PARTNUMBER" "TB67H450FNG"
-			(at 162.56 95.25 0)
+			(at 149.86 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20044,7 +19681,7 @@
 			)
 		)
 		(property "MAX SUPPLY VOLTAGE" "44V"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20056,7 +19693,7 @@
 			)
 		)
 		(property "MIN SUPPLY VOLTAGE" "4.5V"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20068,7 +19705,7 @@
 			)
 		)
 		(property "LCSC PART N." "C545417"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20080,7 +19717,7 @@
 			)
 		)
 		(property "PWM FREQENCY" "400kHz"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20092,7 +19729,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "HSOP8"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20104,7 +19741,7 @@
 			)
 		)
 		(property "RDS(ON)" "600mR"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20116,7 +19753,7 @@
 			)
 		)
 		(property "MAX OUTPUT CURRENT" "3.5A"
-			(at 156.972 88.9 0)
+			(at 144.272 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20165,7 +19802,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 157.48 120.65 0)
+		(at 144.78 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20175,7 +19812,7 @@
 		(dnp no)
 		(uuid "6634843f-791f-4536-9f1f-91e26e715eec")
 		(property "Reference" "#PWR011"
-			(at 157.48 120.65 0)
+			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20186,7 +19823,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 127 0)
+			(at 144.78 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20196,7 +19833,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 120.65 0)
+			(at 144.78 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20206,7 +19843,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 120.65 0)
+			(at 144.78 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20216,7 +19853,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 120.65 0)
+			(at 144.78 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20239,7 +19876,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:Circular_4P")
-		(at 104.14 107.95 180)
+		(at 91.44 124.46 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20249,7 +19886,7 @@
 		(dnp no)
 		(uuid "6dd2ab7b-9184-4385-9803-92153adfbae7")
 		(property "Reference" "CN2"
-			(at 96.52 97.79 0)
+			(at 83.566 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20260,7 +19897,7 @@
 			)
 		)
 		(property "Value" "CTRL_IN"
-			(at 96.52 100.33 0)
+			(at 83.566 114.554 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20271,7 +19908,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:853-004-213R00Y"
-			(at 104.14 107.95 0)
+			(at 91.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20282,7 +19919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 107.95 0)
+			(at 91.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20293,7 +19930,7 @@
 			)
 		)
 		(property "Description" "CONN PLUG FMALE 4POS GOLD SOLDER"
-			(at 104.14 107.95 0)
+			(at 91.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20304,7 +19941,7 @@
 			)
 		)
 		(property "TERMINATION" "Solder"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20316,7 +19953,7 @@
 			)
 		)
 		(property "PARTNUMBER" "853-004-213R001"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20328,7 +19965,7 @@
 			)
 		)
 		(property "NUMBER OF PINS" "4"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20340,7 +19977,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "60V"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20352,7 +19989,7 @@
 			)
 		)
 		(property "LCSC PART N." "C21080541"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20364,7 +20001,7 @@
 			)
 		)
 		(property "CONTACT PLATING" "Gold"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20376,7 +20013,7 @@
 			)
 		)
 		(property "CURRENT RATING" "1A"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20388,7 +20025,7 @@
 			)
 		)
 		(property "CONNECTOR TYPE" "Receptacle"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20400,7 +20037,7 @@
 			)
 		)
 		(property "FASTENING TYPE" "Threaded"
-			(at 90.932 100.584 0)
+			(at 78.232 117.094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20434,7 +20071,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:3V3_BAR")
-		(at 149.86 74.93 180)
+		(at 137.16 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20444,7 +20081,7 @@
 		(dnp no)
 		(uuid "7363c74a-fb46-4106-89cc-6776321f5333")
 		(property "Reference" "#PWR09"
-			(at 149.86 74.93 0)
+			(at 137.16 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20455,7 +20092,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 149.86 71.12 0)
+			(at 137.16 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20465,7 +20102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 74.93 0)
+			(at 137.16 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20475,7 +20112,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 74.93 0)
+			(at 137.16 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20485,7 +20122,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 74.93 0)
+			(at 137.16 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20509,7 +20146,7 @@
 	(symbol
 		(lib_name "Cap_3")
 		(lib_id "Sainsbury Wellcome Centre:Cap")
-		(at 93.98 40.64 90)
+		(at 81.28 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20519,7 +20156,7 @@
 		(dnp no)
 		(uuid "7ec790a6-313e-46eb-936b-cbd6bf5f5897")
 		(property "Reference" "C1"
-			(at 94.615 40.005 90)
+			(at 81.534 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20530,7 +20167,7 @@
 			)
 		)
 		(property "Value" "C0603-100nF-50V"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20542,7 +20179,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:CAP_CHIP_0603"
-			(at 93.98 40.64 0)
+			(at 81.28 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20553,7 +20190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 40.64 0)
+			(at 81.28 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20564,7 +20201,7 @@
 			)
 		)
 		(property "Description" "0603 Multilayer Ceramic Capacitors MLCC"
-			(at 93.98 40.64 0)
+			(at 81.28 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20575,7 +20212,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "100nF"
-			(at 93.98 43.815 90)
+			(at 81.534 58.166 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20586,7 +20223,7 @@
 			)
 		)
 		(property "TOLERANCE" "10%"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20598,7 +20235,7 @@
 			)
 		)
 		(property "CAPACITOR TYPE" "Ceramic"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20610,7 +20247,7 @@
 			)
 		)
 		(property "ROHS" "Yes"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20622,7 +20259,7 @@
 			)
 		)
 		(property "MOUNT" "SMD"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20634,7 +20271,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "C0603"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20646,7 +20283,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X7R"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20658,7 +20295,7 @@
 			)
 		)
 		(property "PARTNUMBER" "CC0603KRX7R9BB104"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20670,7 +20307,7 @@
 			)
 		)
 		(property "LCSC PART N." "C14663"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20682,7 +20319,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0603"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20694,7 +20331,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "50V"
-			(at 91.694 36.322 90)
+			(at 78.994 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20722,7 +20359,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 93.98 44.45 0)
+		(at 81.28 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20732,7 +20369,7 @@
 		(dnp no)
 		(uuid "846c7976-d2b3-4877-964f-202de1c46e96")
 		(property "Reference" "#PWR04"
-			(at 93.98 44.45 0)
+			(at 81.28 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20743,7 +20380,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 50.8 0)
+			(at 81.28 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20753,7 +20390,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 44.45 0)
+			(at 81.28 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20763,7 +20400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 44.45 0)
+			(at 81.28 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20773,7 +20410,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.98 44.45 0)
+			(at 81.28 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20796,7 +20433,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:Header_1X3P")
-		(at 91.44 64.77 0)
+		(at 78.74 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20806,7 +20443,7 @@
 		(dnp no)
 		(uuid "8cfebfcc-59fc-412b-8856-76ee2c2e7fc0")
 		(property "Reference" "CN1"
-			(at 91.44 62.23 0)
+			(at 78.74 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20817,7 +20454,7 @@
 			)
 		)
 		(property "Value" "PIN HEADER"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20828,7 +20465,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:PIN_2.54_90_1X3P"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20839,7 +20476,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20850,7 +20487,7 @@
 			)
 		)
 		(property "Description" "Through Hole,Right Angle,P=2.54mm"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20861,7 +20498,7 @@
 			)
 		)
 		(property "MOUNT" "Through Hole"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20873,7 +20510,7 @@
 			)
 		)
 		(property "NUMBER OF POSITIONS" "3"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20885,7 +20522,7 @@
 			)
 		)
 		(property "GENDER" "Male"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20897,7 +20534,7 @@
 			)
 		)
 		(property "NUMBER OF ROWS" "1"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20909,7 +20546,7 @@
 			)
 		)
 		(property "ORIENTATION" "Right Angle"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20921,7 +20558,7 @@
 			)
 		)
 		(property "LCSC PART N." "C492411"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20933,7 +20570,7 @@
 			)
 		)
 		(property "PITCH" "2.54mm"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20945,7 +20582,7 @@
 			)
 		)
 		(property "PARTNUMBER" "PZ254R-11-03P"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20957,7 +20594,7 @@
 			)
 		)
 		(property "NUMBER OF CONTACTS" "3"
-			(at 91.44 64.77 0)
+			(at 78.74 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20988,7 +20625,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 121.92 69.85 0)
+		(at 109.22 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20998,7 +20635,7 @@
 		(dnp no)
 		(uuid "91932e50-fd4f-405b-9ddc-da5cea2d9520")
 		(property "Reference" "#PWR06"
-			(at 121.92 69.85 0)
+			(at 109.22 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21009,7 +20646,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 76.2 0)
+			(at 109.22 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21019,7 +20656,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 69.85 0)
+			(at 109.22 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21029,7 +20666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 69.85 0)
+			(at 109.22 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21039,7 +20676,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 69.85 0)
+			(at 109.22 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21062,7 +20699,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 149.86 82.55 0)
+		(at 137.16 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21072,7 +20709,7 @@
 		(dnp no)
 		(uuid "9363ec2b-2ddb-4ea7-966b-9cda97c30e57")
 		(property "Reference" "#PWR010"
-			(at 149.86 82.55 0)
+			(at 137.16 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21083,7 +20720,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 88.9 0)
+			(at 137.16 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21093,7 +20730,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 82.55 0)
+			(at 137.16 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21103,7 +20740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 82.55 0)
+			(at 137.16 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21113,7 +20750,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 82.55 0)
+			(at 137.16 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21136,7 +20773,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:Cap")
-		(at 193.04 78.74 90)
+		(at 180.34 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21146,7 +20783,7 @@
 		(dnp no)
 		(uuid "97099cd4-9a39-4088-8e51-0ec3a3e8b6ba")
 		(property "Reference" "C4"
-			(at 193.802 77.978 90)
+			(at 180.848 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21157,7 +20794,7 @@
 			)
 		)
 		(property "Value" "C0805-22uF-25V"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21169,7 +20806,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:CAP_CHIP_0805"
-			(at 193.04 78.74 0)
+			(at 180.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21180,7 +20817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 78.74 0)
+			(at 180.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21191,7 +20828,7 @@
 			)
 		)
 		(property "Description" "0805 Multilayer Ceramic Capacitors MLCC"
-			(at 193.04 78.74 0)
+			(at 180.34 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21202,7 +20839,7 @@
 			)
 		)
 		(property "LCSC PART N." "C45783"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21214,7 +20851,7 @@
 			)
 		)
 		(property "MOUNT" "SMD"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21226,7 +20863,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "25V"
-			(at 193.802 84.074 90)
+			(at 181.102 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21237,7 +20874,7 @@
 			)
 		)
 		(property "TOLERANCE" "20%"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21249,7 +20886,7 @@
 			)
 		)
 		(property "ROHS" "Yes"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21261,7 +20898,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "22µF"
-			(at 193.802 81.788 90)
+			(at 181.102 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21272,7 +20909,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X5R"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21284,7 +20921,7 @@
 			)
 		)
 		(property "CAPACITOR TYPE" "Ceramic"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21296,7 +20933,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "C0805"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21308,7 +20945,7 @@
 			)
 		)
 		(property "PARTNUMBER" "CL21A226MAQNNNE"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21320,7 +20957,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0805"
-			(at 190.754 74.422 90)
+			(at 178.054 90.932 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21348,7 +20985,7 @@
 	)
 	(symbol
 		(lib_id "Sainsbury Wellcome Centre:Res")
-		(at 157.48 116.84 90)
+		(at 144.78 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21358,7 +20995,7 @@
 		(dnp no)
 		(uuid "9cd2f336-081a-4654-98a9-7c9ab7bf70a4")
 		(property "Reference" "R2"
-			(at 158.242 116.586 90)
+			(at 145.542 133.096 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21369,7 +21006,7 @@
 			)
 		)
 		(property "Value" "R0805-0R22"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21381,7 +21018,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:RES_CHIP_0805"
-			(at 157.48 116.84 0)
+			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21392,7 +21029,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 116.84 0)
+			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21403,7 +21040,7 @@
 			)
 		)
 		(property "Description" "Res Thick Film 0805 0.22 Ohm 1% 0.5W(1/2W) 0ppm/C to 100ppm/C Pad SMD T/R Automotive AEC-Q200"
-			(at 157.48 116.84 0)
+			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21414,7 +21051,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "220mR"
-			(at 158.242 119.126 90)
+			(at 145.542 135.636 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21425,7 +21062,7 @@
 			)
 		)
 		(property "NUMBER OF RESISTORS" "1"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21437,7 +21074,7 @@
 			)
 		)
 		(property "TOLERANCE" "1%"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21449,7 +21086,7 @@
 			)
 		)
 		(property "LCSC PART N." "C6844934"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21461,7 +21098,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "R0805"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21473,7 +21110,7 @@
 			)
 		)
 		(property "PARTNUMBER" "ERJ-6DQFR22V"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21485,7 +21122,7 @@
 			)
 		)
 		(property "POWER RATING" "500mW"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21497,7 +21134,7 @@
 			)
 		)
 		(property "MOUNT" "SMD"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21509,7 +21146,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" ""
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21521,7 +21158,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0805"
-			(at 156.718 112.522 90)
+			(at 144.018 129.032 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21550,7 +21187,7 @@
 	(symbol
 		(lib_name "Cap_2")
 		(lib_id "Sainsbury Wellcome Centre:Cap")
-		(at 137.16 40.64 90)
+		(at 124.46 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21560,7 +21197,7 @@
 		(dnp no)
 		(uuid "b42f8267-3d4b-4f80-9642-5c995017ed10")
 		(property "Reference" "C2"
-			(at 137.795 40.005 90)
+			(at 124.714 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21571,7 +21208,7 @@
 			)
 		)
 		(property "Value" "C0603-100nF-50V"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21583,7 +21220,7 @@
 			)
 		)
 		(property "Footprint" "valve driver-import-fps:CAP_CHIP_0603"
-			(at 137.16 40.64 0)
+			(at 124.46 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21594,7 +21231,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 40.64 0)
+			(at 124.46 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21605,7 +21242,7 @@
 			)
 		)
 		(property "Description" "0603 Multilayer Ceramic Capacitors MLCC"
-			(at 137.16 40.64 0)
+			(at 124.46 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21616,7 +21253,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "100nF"
-			(at 137.668 43.688 90)
+			(at 124.714 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21627,7 +21264,7 @@
 			)
 		)
 		(property "TOLERANCE" "10%"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21639,7 +21276,7 @@
 			)
 		)
 		(property "CAPACITOR TYPE" "Ceramic"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21651,7 +21288,7 @@
 			)
 		)
 		(property "ROHS" "Yes"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21663,7 +21300,7 @@
 			)
 		)
 		(property "MOUNT" "SMD"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21675,7 +21312,7 @@
 			)
 		)
 		(property "PICK&PLACEFOOTPRINT" "C0603"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21687,7 +21324,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X7R"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21699,7 +21336,7 @@
 			)
 		)
 		(property "PARTNUMBER" "CC0603KRX7R9BB104"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21711,7 +21348,7 @@
 			)
 		)
 		(property "LCSC PART N." "C14663"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21723,7 +21360,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0603"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21735,7 +21372,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "50V"
-			(at 134.874 36.322 90)
+			(at 122.174 52.832 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21763,7 +21400,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:GND_POWER_GROUND")
-		(at 91.44 105.41 0)
+		(at 78.74 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21773,7 +21410,7 @@
 		(dnp no)
 		(uuid "c45dc35b-7ba3-481e-8721-2a1bb155647b")
 		(property "Reference" "#PWR02"
-			(at 91.44 105.41 0)
+			(at 78.74 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21784,7 +21421,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 111.76 0)
+			(at 78.74 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21794,7 +21431,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 105.41 0)
+			(at 78.74 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21804,7 +21441,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 105.41 0)
+			(at 78.74 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21814,7 +21451,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 91.44 105.41 0)
+			(at 78.74 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21837,7 +21474,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:VCC_BAR")
-		(at 111.76 77.47 180)
+		(at 99.06 93.98 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21847,7 +21484,7 @@
 		(dnp no)
 		(uuid "e7055fdc-f9ea-4de0-9222-67e3af5e877a")
 		(property "Reference" "#PWR05"
-			(at 111.76 77.47 0)
+			(at 99.06 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21858,7 +21495,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 111.76 73.66 0)
+			(at 99.06 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21868,7 +21505,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 77.47 0)
+			(at 99.06 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21878,7 +21515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 77.47 0)
+			(at 99.06 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21888,7 +21525,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 111.76 77.47 0)
+			(at 99.06 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21911,7 +21548,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:3V3_BAR")
-		(at 137.16 36.83 180)
+		(at 124.46 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21921,7 +21558,7 @@
 		(dnp no)
 		(uuid "ea9c6929-8ffc-4a95-b2a7-06e340b759a4")
 		(property "Reference" "#PWR07"
-			(at 137.16 36.83 0)
+			(at 124.46 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21932,7 +21569,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 137.16 33.02 0)
+			(at 124.46 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21942,7 +21579,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 36.83 0)
+			(at 124.46 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21952,7 +21589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 36.83 0)
+			(at 124.46 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21962,7 +21599,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 36.83 0)
+			(at 124.46 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21985,7 +21622,7 @@
 	)
 	(symbol
 		(lib_id "valve driver-altium-import:VCC_BAR")
-		(at 93.98 36.83 180)
+		(at 81.28 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21995,7 +21632,7 @@
 		(dnp no)
 		(uuid "f45f6934-e772-488a-a1f6-a75c6e4bda5f")
 		(property "Reference" "#PWR03"
-			(at 93.98 36.83 0)
+			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22006,7 +21643,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 93.98 33.02 0)
+			(at 81.28 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22016,7 +21653,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 36.83 0)
+			(at 81.28 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22026,7 +21663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 36.83 0)
+			(at 81.28 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22036,7 +21673,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.98 36.83 0)
+			(at 81.28 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

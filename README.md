@@ -58,11 +58,11 @@ To open and edit the source design files:
 2. Tag that commit and push the tag:
 
    ```sh
-   git tag v1.2.0
-   git push origin v1.2.0
+   git tag v1.1.1
+   git push origin v1.1.1
    ```
 
-GitHub Actions then exports the production files from the KiCad and SolidCraft sources and publishes the release. Use a tag with a hyphen, such as `v1.2.0-rc1`, for a trial run: it is published as a pre-release and does not replace the latest release.
+GitHub Actions then exports the production files from the KiCad and SolidCraft sources and publishes the release. The release notes combine this project's [.github/release-notes.md](.github/release-notes.md), the [shared FabLabs template](https://github.com/SainsburyWellcomeCentre/fablabs-documentation/tree/master/templates) and fabrication parameters read from the KiCad board. Use a tag with a hyphen, such as `v1.1.1-rc1`, for a trial run: it is published as a pre-release and does not replace the latest release.
 
 ## 📜 License
 

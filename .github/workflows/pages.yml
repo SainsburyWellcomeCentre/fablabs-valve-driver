@@ -1,15 +1,22 @@
 name: Deploy viewer to GitHub Pages
 
+# The page comes from the shared template in fablabs-documentation and loads the design files
+# from main, so it only needs deploying again when the template or the settings below change.
 on:
   push:
     branches: [main]
-    paths: ["doc/**", ".github/workflows/pages.yml"]
+    paths: [".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
+
+env:
+  TITLE: FabLabs Valve Driver
+  MECHANICAL: hardware/mCAD/valve driver master.sc
+  ELECTRONICS: hardware/eCAD/valve driver.kicad_pro
 
 concurrency:
   group: pages
@@ -22,10 +29,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: SainsburyWellcomeCentre/fablabs-documentation
+          path: .fablabs-documentation
+          sparse-checkout: templates
+          persist-credentials: false
+      - name: Build the page
+        run: |
+          python3 .fablabs-documentation/templates/viewer/build_viewer.py \
+            "${GITHUB_REPOSITORY#*/}" "$TITLE" "$MECHANICAL" "$ELECTRONICS" _site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: doc
+          path: _site
 
   deploy:
     needs: upload

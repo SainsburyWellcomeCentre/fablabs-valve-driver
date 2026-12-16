@@ -1,61 +1,75 @@
 #!/usr/bin/env bash
-# Build the release files from the KiCad and SolidCraft sources.
-# Usage: build-release.sh <tag> <output folder>
-# Needs kicad-cli, solidcraft-cli and zip on the PATH.
+# Build the release files and notes from the KiCad and SolidCraft sources.
+# Usage: build-release.sh <output folder> <templates/release folder of fablabs-documentation>
+# Writes the files to publish to <output folder>/files and the notes to <output folder>/notes.md.
+# Needs kicad-cli, solidcraft-cli, zip and python3 on the PATH.
 set -euo pipefail
 
-tag=$1
-mkdir -p "$2"
-out=$(cd "$2" && pwd)
+name=valve_driver
+mkdir -p "$1/files"
+out=$(cd "$1" && pwd)
+files="$out/files"
+template=$(cd "$2" && pwd)
 cd "$(dirname "$0")/../.."
 
-# Work on a copy inside the repository folder, so the sources are never changed.
+# Work on a copy, so the sources are never changed. Renaming it also names the Gerbers.
+work=.release-build
 trap 'rm -rf .release-build' EXIT
-rm -rf .release-build
-mkdir -p .release-build/PCB/{Fabrication,Assembly,Drawing} .release-build/3DP
-cp -r hardware/eCAD .release-build/eCAD
-pcb=".release-build/eCAD/valve driver.kicad_pcb"
-sch=".release-build/eCAD/valve driver.kicad_sch"
+rm -rf "$work"
+mkdir -p "$work/fabrication"
+for ext in kicad_pro kicad_pcb kicad_sch; do
+  cp "hardware/eCAD/valve driver.$ext" "$work/$name.$ext"
+done
+pcb="$work/$name.kicad_pcb"
+sch="$work/$name.kicad_sch"
 
-# kicad-cli cannot override ${REVISION}, so write the tag into the copied title block.
-sed -i "s|\${REVISION}|$tag|" "$sch"
+# solidcraft-cli sometimes hangs at startup, so limit its time and try again.
+export_part() {
+  for attempt in 1 2 3; do
+    timeout -k 5 120 solidcraft-cli run --in "$1" --out "$2" < /dev/null && return
+    echo "Export of $2 failed (attempt $attempt)" >&2
+  done
+  return 1
+}
 
-# Fabrication: Gerbers and drill files, measured from the board's lower left corner.
-kicad-cli pcb export gerbers --use-drill-file-origin \
+# Covers: STEP for editing, STL for printing
+for part in "top cover" "bottom cover" "top cover-pin header" "bottom cover-pin header"; do
+  for format in step stl; do
+    export_part "hardware/mCAD/$part.sc" "$files/$part.$format"
+  done
+done
+
+# Gerber and drill files, measured from the board's lower left corner
+kicad-cli pcb export gerbers --use-drill-file-origin --no-protel-ext \
   --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.SilkS,B.SilkS,Edge.Cuts \
-  --output .release-build/PCB/Fabrication/ "$pcb"
-kicad-cli pcb export drill --drill-origin plot --excellon-separate-th \
-  --output .release-build/PCB/Fabrication/ "$pcb"
+  --output "$work/fabrication/" "$pcb"
+kicad-cli pcb export drill --format gerber --drill-origin plot --output "$work/fabrication/" "$pcb"
+mv "$work/fabrication/$name-PTH-drl.gbr" "$work/fabrication/${name}_PTH.gbr"
+mv "$work/fabrication/$name-NPTH-drl.gbr" "$work/fabrication/${name}_NPTH.gbr"
+rm -f "$files/Fabrication.zip"
+(cd "$work/fabrication" && zip -q "$files/Fabrication.zip" ./*)
 
-# Assembly: column names follow what JLCPCB expects.
-kicad-cli pcb export pos --format csv --units mm --use-drill-file-origin \
-  --output .release-build/PCB/Assembly/pick_and_place.csv "$pcb"
-sed -i '1s/.*/Designator,Comment,Footprint,Mid X,Mid Y,Rotation,Layer/' .release-build/PCB/Assembly/pick_and_place.csv
+# Assembly: column names follow what JLCPCB expects
+pos="$files/${name}_pick_and_place.csv"
+bom="$files/${name}_BOM.csv"
+kicad-cli pcb export pos --format csv --units mm --use-drill-file-origin --output "$pos" "$pcb"
+sed -i '1s/.*/Designator,Comment,Footprint,Mid X,Mid Y,Rotation,Layer/' "$pos"
 kicad-cli sch export bom --group-by Value,Footprint --ref-range-delimiter '' \
   --fields 'Value,Reference,Footprint,ALTIUM_VALUE,${QUANTITY},Description,PARTNUMBER,LCSC PART N.' \
   --labels 'Comment,Designator,Footprint,Value,Quantity,Description,Part Number,LCSC Part Number' \
-  --output .release-build/PCB/Assembly/BOM.csv "$sch"
-sed -i 's/"valve driver-import-fps:/"/' .release-build/PCB/Assembly/BOM.csv
-kicad-cli pcb render --side top --width 1600 --height 1400 --background opaque \
-  --output ".release-build/PCB/Assembly/top view.png" "$pcb"
+  --output "$bom" "$sch"
+sed -i 's/"valve driver-import-fps:/"/' "$bom"  # drop the footprint library name
 
-# Drawing
-kicad-cli pcb export step --drill-origin --output ".release-build/PCB/Drawing/valve driver.step" "$pcb"
+# Assembled board
 kicad-cli pcb export dxf --mode-single --output-units mm --use-drill-origin \
-  --layers Edge.Cuts,F.Mask,F.SilkS --output ".release-build/PCB/Drawing/valve driver.dxf" "$pcb"
+  --layers Edge.Cuts,F.Mask,F.SilkS --output "$files/${name}_PCBA.DXF" "$pcb"
+kicad-cli pcb export step --force --drill-origin --output "$files/${name}_PCBA.step" "$pcb"
 
-# The schematic has its own title block, so leave out KiCad's drawing sheet.
-kicad-cli sch export pdf --exclude-drawing-sheet --no-background-color \
-  --output "$out/Schematic.pdf" "$sch"
+# Design sources, with their licence
+git archive --format=zip --output "$files/source_code.zip" HEAD hardware
 
-# 3D prints
-for part in "top cover" "bottom cover" "top cover-pin header" "bottom cover-pin header"; do
-  solidcraft-cli run --in "hardware/mCAD/$part.sc" --out ".release-build/3DP/$part.stl" < /dev/null
-done
-
-# The hardware licence asks for its notices to travel with the design.
-cp hardware/LICENSE .release-build/PCB/LICENSE
-cp hardware/LICENSE .release-build/3DP/LICENSE
-rm -f "$out/PCB.zip" "$out/3DP.zip"
-(cd .release-build/PCB && zip -qr "$out/PCB.zip" .)
-(cd .release-build/3DP && zip -qr "$out/3DP.zip" .)
+# Release notes: the shared template, this project's sections and values read from the board
+repo=$(basename -s .git "$(git remote get-url origin)")
+kicad-cli pcb export stats --format json --units mm --output "$work/stats.json" "$pcb"
+python3 "$template/fill_release_notes.py" "$repo" .github/release-notes.md "$pcb" \
+  "$work/stats.json" "$work/fabrication/$name-job.gbrjob" "$files" > "$out/notes.md"
