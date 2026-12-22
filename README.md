@@ -8,8 +8,8 @@ This board accepts a 3.3–5V TTL logic input and drives solenoid valves from a 
 
 <table>
   <tr>
-    <td><img src="doc/.img/assembled_M5.png" alt="M5 Connector" width="300"/></td>
-    <td><img src="doc/.img/assembled_pin.png" alt="Pin Header" width="300"/></td>
+    <td><img src="docs/images/assembled_M5.png" alt="M5 Connector" width="300"/></td>
+    <td><img src="docs/images/assembled_pin.png" alt="Pin Header" width="300"/></td>
   </tr>
 </table>
 
@@ -35,9 +35,9 @@ Explore the design in your browser, with nothing to install:
 
 <table>
   <tr>
-    <td><img src="doc/.img/M5_connector.png" alt="M5 Connector Pinout" width="300"/></td>
-    <td><img src="doc/.img/pin_header.png" alt="Pin Header Pinout" width="300"/></td>
-    <td><img src="doc/.img/screw_terminal.png" alt="Screw Terminal Pinout" width="300"/></td>
+    <td><img src="docs/images/M5_connector.png" alt="M5 Connector Pinout" width="300"/></td>
+    <td><img src="docs/images/pin_header.png" alt="Pin Header Pinout" width="300"/></td>
+    <td><img src="docs/images/screw_terminal.png" alt="Screw Terminal Pinout" width="300"/></td>
   </tr>
 </table>
 

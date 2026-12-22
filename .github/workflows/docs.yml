@@ -1,0 +1,16 @@
+name: Docs
+
+# Checks docs.yml, the pages, their links and the register list.
+# The check itself is shared by all projects and lives in fablabs-documentation.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: SainsburyWellcomeCentre/fablabs-documentation/.github/workflows/project-docs.yml@master

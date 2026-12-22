@@ -1,0 +1,15 @@
+# What the FabLabs documentation site shows for this project.
+title: FabLabs Valve Driver
+
+# Pages in docs/, in menu order. The README always comes first.
+pages:
+  - assembly.md
+
+# One entry per version of the enclosure. Both use the same board.
+designs:
+  - name: M5 connector
+    mechanical: hardware/mCAD/valve driver master.sc
+    electronics: hardware/eCAD/valve driver.kicad_pro
+  - name: Pin header
+    mechanical: hardware/mCAD/valve driver master-pin header.sc
+    electronics: hardware/eCAD/valve driver.kicad_pro
